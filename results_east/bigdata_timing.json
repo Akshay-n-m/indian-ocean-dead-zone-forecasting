@@ -1,0 +1,14 @@
+{
+  "graph_build_s": 0.18514252299792133,
+  "dask_compute_s": 2.9576914070021303,
+  "dask_chunks": "(64, 64, 64)...",
+  "total_s": 7.321072470000217,
+  "days": 3652,
+  "grid": [
+    49,
+    39
+  ],
+  "shelf_nodes": 107,
+  "ocean_cells": 1209,
+  "synthetic": false
+}

@@ -1,0 +1,9 @@
+src_h,src_w,upsample,impl,time_ms,speedup_vs_seq,max_err
+256,256,6,cpu_sequential,8.1027,1.0,0
+256,256,6,cpu_openmp,3.3253,2.437,0
+256,256,6,cuda_global,0.1637,49.486,6.10352e-05
+256,256,6,cuda_texture,0.1663,48.712,0.00265503
+1024,1024,4,cpu_sequential,58.8480,1.0,0
+1024,1024,4,cpu_openmp,12.3720,4.757,0
+1024,1024,4,cuda_global,1.2045,48.858,3.05176e-05
+1024,1024,4,cuda_texture,1.2224,48.141,3.05176e-05

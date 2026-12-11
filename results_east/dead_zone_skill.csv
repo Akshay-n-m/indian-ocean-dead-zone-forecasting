@@ -1,0 +1,13 @@
+model,horizon_days,subset,mean_actual_zones,mean_predicted_zones,count_exact_rate,count_within_1_rate,count_MAE,zone_detection_rate,false_zone_rate
+anomaly_persistence,7,all_days,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+anomaly_persistence,7,monsoon_jun_nov,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+anomaly_persistence,14,all_days,0.0,0.009776536312849162,0.9902234636871509,1.0,0.009776536312849162,0.0,1.0
+anomaly_persistence,14,monsoon_jun_nov,0.0,0.01912568306010929,0.9808743169398907,1.0,0.01912568306010929,0.0,1.0
+persistence,7,all_days,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+persistence,7,monsoon_jun_nov,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+persistence,14,all_days,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+persistence,14,monsoon_jun_nov,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+stgcn,7,all_days,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+stgcn,7,monsoon_jun_nov,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+stgcn,14,all_days,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+stgcn,14,monsoon_jun_nov,0.0,0.0,1.0,1.0,0.0,0.0,0.0

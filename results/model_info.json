@@ -1,0 +1,22 @@
+{
+  "nodes": 242,
+  "features": 8,
+  "input_days": 14,
+  "horizons": [
+    7,
+    14
+  ],
+  "train_samples": 2529,
+  "val_samples": 352,
+  "test_samples": 716,
+  "val_sigma": {
+    "7": 8.398082733154297,
+    "14": 12.200967788696289
+  },
+  "device": "cuda",
+  "parameters": 78498,
+  "seasonal_nodes": 164,
+  "permanent_hypoxic_nodes": 5,
+  "never_hypoxic_nodes": 73,
+  "synthetic": false
+}

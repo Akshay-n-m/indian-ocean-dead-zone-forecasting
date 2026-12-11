@@ -1,0 +1,81 @@
+3652 days x 107 shelf nodes x 8 features | synthetic=False
+samples  train 2529  val 352  test 716
+graph: 107 nodes, 468 candidate directed edges
+device: NVIDIA GeForce RTX 4060 Laptop GPU
+training temporal_only ...
+  [temporal_only] epoch   1  train 0.0317  val RMSE  13.25  (1.5s)
+  [temporal_only] epoch   2  train 0.0246  val RMSE  12.93  (0.6s)
+  [temporal_only] epoch   3  train 0.0232  val RMSE  12.84  (0.6s)
+  [temporal_only] epoch   4  train 0.0226  val RMSE  12.77  (0.6s)
+  [temporal_only] epoch   5  train 0.0218  val RMSE  13.00  (0.6s)
+  [temporal_only] epoch   6  train 0.0216  val RMSE  13.28  (0.5s)
+  [temporal_only] epoch   7  train 0.0216  val RMSE  12.79  (0.6s)
+  [temporal_only] epoch   8  train 0.0207  val RMSE  12.64  (0.6s)
+  [temporal_only] epoch   9  train 0.0205  val RMSE  12.65  (0.5s)
+  [temporal_only] epoch  10  train 0.0204  val RMSE  12.63  (0.5s)
+  [temporal_only] epoch  11  train 0.0202  val RMSE  12.57  (0.6s)
+  [temporal_only] epoch  12  train 0.0202  val RMSE  12.56  (0.6s)
+  [temporal_only] epoch  13  train 0.0207  val RMSE  12.62  (0.6s)
+  [temporal_only] epoch  14  train 0.0200  val RMSE  12.56  (0.6s)
+  [temporal_only] epoch  15  train 0.0200  val RMSE  12.47  (0.6s)
+  [temporal_only] epoch  16  train 0.0197  val RMSE  12.65  (0.6s)
+  [temporal_only] epoch  17  train 0.0197  val RMSE  12.50  (0.5s)
+  [temporal_only] epoch  18  train 0.0194  val RMSE  12.58  (0.6s)
+  [temporal_only] epoch  19  train 0.0191  val RMSE  12.61  (0.6s)
+  [temporal_only] epoch  20  train 0.0188  val RMSE  12.62  (0.6s)
+  [temporal_only] epoch  21  train 0.0189  val RMSE  12.58  (0.6s)
+  [temporal_only] early stop
+training stgcn ...
+  [stgcn] epoch   1  train 0.0324  val RMSE  14.08  (1.0s)
+  [stgcn] epoch   2  train 0.0265  val RMSE  13.17  (1.0s)
+  [stgcn] epoch   3  train 0.0241  val RMSE  13.40  (1.0s)
+  [stgcn] epoch   4  train 0.0234  val RMSE  13.05  (1.0s)
+  [stgcn] epoch   5  train 0.0221  val RMSE  12.93  (1.0s)
+  [stgcn] epoch   6  train 0.0216  val RMSE  12.87  (1.0s)
+  [stgcn] epoch   7  train 0.0213  val RMSE  12.64  (1.0s)
+  [stgcn] epoch   8  train 0.0205  val RMSE  12.60  (1.0s)
+  [stgcn] epoch   9  train 0.0207  val RMSE  12.45  (1.0s)
+  [stgcn] epoch  10  train 0.0198  val RMSE  12.45  (1.0s)
+  [stgcn] epoch  11  train 0.0195  val RMSE  12.50  (1.0s)
+  [stgcn] epoch  12  train 0.0191  val RMSE  12.35  (1.0s)
+  [stgcn] epoch  13  train 0.0185  val RMSE  12.71  (1.0s)
+  [stgcn] epoch  14  train 0.0183  val RMSE  12.58  (1.0s)
+  [stgcn] epoch  15  train 0.0181  val RMSE  13.00  (1.0s)
+  [stgcn] epoch  16  train 0.0174  val RMSE  12.51  (1.0s)
+  [stgcn] epoch  17  train 0.0165  val RMSE  12.35  (1.0s)
+  [stgcn] epoch  18  train 0.0163  val RMSE  12.64  (1.0s)
+  [stgcn] epoch  19  train 0.0161  val RMSE  12.64  (1.0s)
+  [stgcn] epoch  20  train 0.0163  val RMSE  12.55  (1.0s)
+  [stgcn] epoch  21  train 0.0154  val RMSE  12.79  (1.0s)
+  [stgcn] epoch  22  train 0.0152  val RMSE  12.92  (1.0s)
+  [stgcn] epoch  23  train 0.0150  val RMSE  12.82  (1.0s)
+  [stgcn] early stop
+nodes: 24 seasonal, 8 permanently hypoxic, 75 never hypoxic (training years)
+
+TEST (2021-2022, monsoon season, all_nodes):
+              model  horizon_days    MAE   RMSE  precision  recall    F1
+        persistence             7  6.371 11.369      0.917   0.913 0.915
+        persistence            14  9.316 16.050      0.879   0.873 0.876
+        climatology             7 13.034 21.390      0.681   0.988 0.807
+        climatology            14 13.034 21.390      0.681   0.988 0.807
+anomaly_persistence             7  6.574 11.592      0.908   0.929 0.918
+anomaly_persistence            14  9.617 16.270      0.874   0.901 0.887
+      temporal_only             7  6.278 10.892      0.903   0.944 0.923
+      temporal_only            14  8.909 14.920      0.857   0.925 0.890
+              stgcn             7  6.840 11.517      0.886   0.953 0.919
+              stgcn            14  9.841 16.039      0.816   0.943 0.875
+
+TEST (2021-2022, monsoon season, seasonal_nodes):
+              model  horizon_days    MAE   RMSE  precision  recall    F1
+        persistence             7 11.977 15.876      0.769   0.759 0.764
+        persistence            14 17.831 22.919      0.657   0.644 0.650
+        climatology             7 30.001 36.297      0.418   0.975 0.585
+        climatology            14 30.001 36.297      0.418   0.975 0.585
+anomaly_persistence             7 12.045 16.185      0.754   0.806 0.779
+anomaly_persistence            14 18.006 23.143      0.662   0.727 0.693
+      temporal_only             7 11.536 15.651      0.743   0.846 0.791
+      temporal_only            14 16.837 22.041      0.639   0.791 0.707
+              stgcn             7 12.376 16.729      0.712   0.872 0.784
+              stgcn            14 18.818 24.340      0.577   0.844 0.685
+training step on cpu: 166.1 ms/batch
+training step on cuda: 12.5 ms/batch

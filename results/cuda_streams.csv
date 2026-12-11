@@ -1,0 +1,10 @@
+method,streams,nodes,features,days,total_ms,speedup_vs_sync
+sync_pageable,1,1000000,16,16,547.600,1.0
+depth_first,1,1000000,16,16,346.546,1.580
+depth_first,2,1000000,16,16,341.376,1.604
+depth_first,4,1000000,16,16,341.225,1.605
+depth_first,8,1000000,16,16,340.099,1.610
+breadth_first,1,1000000,16,16,341.235,1.605
+breadth_first,2,1000000,16,16,260.679,2.101
+breadth_first,4,1000000,16,16,228.855,2.393
+breadth_first,8,1000000,16,16,213.911,2.560

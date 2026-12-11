@@ -1,0 +1,3 @@
+device,ms_per_batch,batch_size,nodes,cpu_threads
+cpu,435.7527765998384,32,242,12
+cuda,33.91667064988724,32,242,12

@@ -1,0 +1,5 @@
+NVIDIA GeForce RTX 4060 Laptop GPU
+SMs 24
+memory_GB 8.6
+copy_engines 1
+cpu_threads 24

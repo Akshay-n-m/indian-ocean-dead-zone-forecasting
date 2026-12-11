@@ -1,0 +1,9 @@
+data/
+results/logs/
+results/*.pt
+results/*.npz
+cpp/preprocess_omp
+cuda/spmm_bench
+__pycache__/
+*.pyc
+.venv/
