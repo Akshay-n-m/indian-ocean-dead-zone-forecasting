@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Oceanic Dead Zone Prediction along the Indian Coast using a Hybrid CPU-GPU Spatio-Temporal Graph Network"
+type: software
+authors:
+  - name: "Akshay N M"
+  - name: "Aditya Bizli"
+  - name: "Adhoksh H S"
+  - name: "Srajan"
+repository-code: "https://github.com/Akshay-n-m/indian-ocean-dead-zone-forecasting"
+license: MIT
+date-released: "2026-12-11"
+keywords:
+  - hypoxia
+  - dead zone
+  - Arabian Sea
+  - spatio-temporal graph neural network
+  - CUDA
+  - OpenMP
+  - Dask

@@ -1,9 +1,29 @@
+# Data (downloaded, ~2 GB)
 data/
-results/logs/
-results/*.pt
-results/*.npz
+
+# Large or regenerable run outputs
+results*/logs/
+results*/*.pt
+results*/*.npz
+
+# Word copy of the report (the PDF is tracked)
+report/*.docx
+~$*
+
+# Build outputs
 cpp/preprocess_omp
 cuda/spmm_bench
+*.o
+
+# Python
 __pycache__/
 *.pyc
 .venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
